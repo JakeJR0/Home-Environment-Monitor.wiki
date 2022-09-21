@@ -1,4 +1,4 @@
-# Welcome to the Home Environment Monitor Tutorial
+# How to set up the Home Environment Monitor (HEM)
 
 <p align="center">
   <picture width="10px">
